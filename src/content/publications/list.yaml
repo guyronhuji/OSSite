@@ -2,20 +2,23 @@ updated: 2025-12-11
 items:
   - id: aryan-ararat
     year: 2026
-    status: forthcoming
+    status: published
     type: article
-    title: "Aryan Ararat: Racial Humanitarianism for the Armenians in Late Victorian
-      Discourse (1876-1901)"
+    title: >-
+      Aryan Ararat: Racial Humanitarianism for the Armenians in Late Victorian
+      Discourse (1876-1901)
     authors: Oded Y. Steinberg
     venue: The English Historical Review
     details: Forthcoming.
-    url: https://odedsteinberg.huji.ac.il/publications/%E2%80%98aryan-ararat%E2%80%99-%E2%80%98racial-humanitarianism%E2%80%99-armenians-late-victorian
+    doi: 10.1093/ehr/ceag178
+    url: https://academic.oup.com/ehr/advance-article/doi/10.1093/ehr/ceag178/8788768
   - id: zeitenwenden-edited
     year: 2026
     status: forthcoming
     type: edited_volume
-    title: "Zeitenwenden: New Approaches to the History of Periodization and Time,
-      ca. 1750 to the Present"
+    title: >-
+      Zeitenwenden: New Approaches to the History of Periodization and Time, ca.
+      1750 to the Present
     authors: Marcus Colla, Anna Gutgarts, and Oded Y. Steinberg (eds.)
     venue: De Gruyter-Brill
     details: Fifth volume in the Time and Periodization in History series.
@@ -24,8 +27,9 @@ items:
     year: 2026
     status: forthcoming
     type: chapter
-    title: "Non-intervention: Pogroms and Genocides Against Jews and Armenians in
-      the late Nineteenth and Early Twentieth Centuries"
+    title: >-
+      Non-intervention: Pogroms and Genocides Against Jews and Armenians in the
+      late Nineteenth and Early Twentieth Centuries
     authors: Oded Y. Steinberg
     venue: Handbook on International Law and History (Routledge)
     details: Forthcoming chapter.
@@ -43,7 +47,8 @@ items:
     year: 2024
     status: published
     type: article
-    title: Minorities aiding minorities? British Jewish response to Armenian
+    title: >-
+      Minorities aiding minorities? British Jewish response to Armenian
       suffering in the late Victorian era
     authors: Oded Y. Steinberg
     venue: Journal of Modern Jewish Studies, 23(2)
@@ -70,7 +75,7 @@ items:
   - id: charles-kingsley-review
     year: 2023
     status: published
-    type: book_review
+    type: other
     title: "Charles Kingsley: Faith, Flesh, and Fantasy"
     authors: Oded Y. Steinberg
     venue: Victorian Studies, 65(2)
@@ -89,8 +94,9 @@ items:
     year: 2023
     status: published
     type: article
-    title: "Entangled Minorities: Armenians, Jews, and Humanitarianism in the Age of
-      Questions, 1830-1900"
+    title: >-
+      Entangled Minorities: Armenians, Jews, and Humanitarianism in the Age of
+      Questions, 1830-1900
     authors: Jean-Michel Johnston and Oded Y. Steinberg
     venue: The Historical Journal, 66(1)
     details: pp. 72-100.
@@ -108,8 +114,9 @@ items:
     year: 2021
     status: published
     type: article
-    title: "Contesting Teutomania: Robert Gordon Latham, Race, Ethnology and
-      Historical Migrations"
+    title: >-
+      Contesting Teutomania: Robert Gordon Latham, Race, Ethnology and
+      Historical Migrations
     authors: Oded Y. Steinberg
     venue: History of European Ideas, 47(8)
     details: pp. 1331-1347.
@@ -129,8 +136,9 @@ items:
     year: 2018
     status: published
     type: article
-    title: "The Confirmation of the Worst Fears: James Bryce, British Diplomacy and
-      the Armenian Massacres of 1894-1896"
+    title: >-
+      The Confirmation of the Worst Fears: James Bryce, British Diplomacy and
+      the Armenian Massacres of 1894-1896
     authors: Oded Y. Steinberg
     venue: Etudes armeniennes contemporaines, 11
     details: pp. 15-39.
@@ -140,7 +148,8 @@ items:
     year: 2018
     status: published
     type: article
-    title: The Unity of History and Periods? The Unique Historical Periodization of
+    title: >-
+      The Unity of History and Periods? The Unique Historical Periodization of
       E. A. Freeman
     authors: Oded Y. Steinberg
     venue: Modern Intellectual History, 15(3)
@@ -166,4 +175,3 @@ items:
     venue: Journal of Levantine Studies, 5(2)
     details: pp. 13-33.
     url: https://odedsteinberg.huji.ac.il/publications/james-bryce-and-origins-armenian-question
-  - {}
